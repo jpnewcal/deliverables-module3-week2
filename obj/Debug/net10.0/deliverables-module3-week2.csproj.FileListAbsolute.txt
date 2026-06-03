@@ -1,0 +1,15 @@
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/bin/Debug/net10.0/deliverables-module3-week2
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/bin/Debug/net10.0/deliverables-module3-week2.deps.json
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/bin/Debug/net10.0/deliverables-module3-week2.runtimeconfig.json
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/bin/Debug/net10.0/deliverables-module3-week2.dll
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/bin/Debug/net10.0/deliverables-module3-week2.pdb
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/deliverables-module3-week2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/deliverables-module3-week2.AssemblyInfoInputs.cache
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/deliverables-module3-week2.AssemblyInfo.cs
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/deliverables-module3-week2.csproj.CoreCompileInputs.cache
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/deliverables-module3-week2.sourcelink.json
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/deliverables-module3-week2.dll
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/refint/deliverables-module3-week2.dll
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/deliverables-module3-week2.pdb
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/deliverables-module3-week2.genruntimeconfig.cache
+/Users/julien-pierregoyetche/projects/deliverables-module3-week2/obj/Debug/net10.0/ref/deliverables-module3-week2.dll
